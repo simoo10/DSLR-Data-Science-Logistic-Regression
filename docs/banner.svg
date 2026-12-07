@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="DSLR: Harry Potter and the Data Scientist">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1750"/><stop offset="1" stop-color="#12306b"/></linearGradient></defs>
+<rect width="1200" height="260" rx="18" fill="url(#g)"/>
+<g opacity=".18" fill="#ffffff"><circle cx="1040" cy="40" r="3"/><circle cx="1110" cy="90" r="2"/><circle cx="960" cy="200" r="2.5"/><circle cx="1150" cy="190" r="3"/><circle cx="880" cy="60" r="2"/><circle cx="700" cy="30" r="2"/></g>
+<text x="70" y="115" font-family="Georgia,'Iowan Old Style',serif" font-size="72" font-weight="700" fill="#ffffff">DSLR</text>
+<text x="72" y="160" font-family="Georgia,'Iowan Old Style',serif" font-size="30" fill="#e8d9ff">Harry Potter and the Data Scientist</text>
+<text x="72" y="203" font-family="system-ui,Segoe UI,sans-serif" font-size="20" fill="#bcd0ff">Logistic regression from scratch · one-vs-all · gradient descent</text>
+<g><circle cx="880" cy="150" r="34" fill="#9b2335"/><circle cx="960" cy="150" r="34" fill="#d4a017"/><circle cx="1040" cy="150" r="34" fill="#2b5aa6"/><circle cx="1120" cy="150" r="34" fill="#2e7d4f"/></g>
+<g font-family="system-ui,Segoe UI,sans-serif" font-size="15" fill="#ffffff" text-anchor="middle"><text x="880" y="212">Gryffindor</text><text x="960" y="212">Hufflepuff</text><text x="1040" y="212">Ravenclaw</text><text x="1120" y="212">Slytherin</text></g>
+</svg>
